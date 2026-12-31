@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=FFD700&height=200&section=header&text=Gurpreet%20Singh&fontSize=42&fontColor=1a1a1a&fontAlignY=40&desc=Offensive%20Security%20%C2%B7%20Penetration%20Testing%20%C2%B7%20Red%20Team&descSize=16&descAlignY=62&descColor=8B0000" width="100%"/>
 </a>
 
-[![Email](https://img.shields.io/badge/Email-gskhalsa6245%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gskhalsa6245@gmail.com)
+[![Email](https://img.shields.io/badge/Email-research.infosec%40proton.me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gskhalsa6245@gmail.com)
 [![Labs](https://img.shields.io/badge/Offensive%20Security%20Labs-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gurpreet-Singh-offensive-Security/Offensive-Security-Labs)
 
 </div>
